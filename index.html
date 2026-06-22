@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Focus Tracker — Know Where Your Hours Actually Go</title>
+<meta name="description" content="A Chrome extension that quietly tracks how you spend your time across learning, design, and research — automatically, privately, and entirely on your device."/>
+<link rel="stylesheet" href="style.css"/>
+
+</head>
+<body>
+
+<!-- ── Nav ─────────────────────────────────────────────────────────────────── -->
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-brand">
+      <div class="nav-icon">⏱</div>
+      Focus Tracker
+    </a>
+    <ul class="nav-links">
+      <li><a href="#story">Why</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#install">Install</a></li>
+      <li><a href="#install" class="nav-cta">Get it free</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ── Hero ────────────────────────────────────────────────────────────────── -->
+<section class="hero">
+  <div class="container">
+
+    <div class="hero-eyebrow">
+      <span></span>
+      Chrome Extension · Free · No account needed
+    </div>
+
+    <h1>You're learning.<br><em>Prove it to yourself.</em></h1>
+
+    <p class="hero-sub">
+      Focus Tracker runs quietly in the background and records exactly how much time you spend on learning, design, and deep thinking — while you're busy with everything else.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#install" class="btn-primary">
+        <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+        Download Extension
+      </a>
+      <a href="#features" class="btn-ghost">
+        See what it tracks →
+      </a>
+    </div>
+
+    <!-- macOS window frame -->
+    <div class="mac-window-wrap">
+      <div class="mac-window">
+        <!-- Titlebar -->
+        <div class="mac-titlebar">
+          <div class="traffic-lights">
+            <div class="tl tl-red"></div>
+            <div class="tl tl-yellow"></div>
+            <div class="tl tl-green"></div>
+          </div>
+          <div class="mac-titlebar-txt">Focus Tracker</div>
+          <div style="width:42px"></div>
+        </div>
+
+        <!-- Popup content -->
+        <div class="ext-popup">
+
+          <div class="ext-header">
+            <div class="ext-header-left">
+              <div class="ext-logo">⏱</div>
+              <div class="ext-appname">Focus Tracker</div>
+            </div>
+            <div class="ext-dots">
+              <div class="ext-dot"></div>
+              <div class="ext-dot"></div>
+              <div class="ext-dot"></div>
+            </div>
+          </div>
+
+          <div class="ext-livebar">
+            <div class="ext-live-dot"></div>
+            <div class="ext-live-txt">Tracking <strong>IBM Your Learning</strong></div>
+            <div class="ext-live-timer">42m</div>
+          </div>
+
+          <div class="ext-segs">
+            <div class="ext-seg on">Today</div>
+            <div class="ext-seg">Yesterday</div>
+            <div class="ext-seg">7 Days</div>
+            <div class="ext-seg">30 Days</div>
+            <div class="ext-seg">Custom</div>
+          </div>
+
+          <div class="ext-hero">
+            <svg class="ext-ring-svg" width="52" height="52" viewBox="0 0 52 52">
+              <circle class="ext-ring-track" cx="26" cy="26" r="22"/>
+              <circle class="ext-ring-fill"  cx="26" cy="26" r="22"/>
+            </svg>
+            <div class="ext-hero-right">
+              <div class="ext-focus-lbl">Focus Time</div>
+              <div class="ext-focus-time">3h 22m</div>
+              <div class="ext-focus-sub">9 sessions · Today</div>
+            </div>
+          </div>
+
+          <div class="ext-cats">
+
+            <div class="ext-cat">
+              <div class="ext-cat-row">
+                <div class="ext-cat-ic" style="background:rgba(48,209,88,0.15)">📚</div>
+                <div class="ext-cat-info">
+                  <div class="ext-cat-name">Learning</div>
+                  <div class="ext-cat-sess">4 sessions</div>
+                </div>
+                <div class="ext-cat-time" style="color:#30D158">1h 45m</div>
+              </div>
+              <div class="ext-bar"><div class="ext-bar-fill" style="width:100%;background:#30D158"></div></div>
+            </div>
+
+            <div class="ext-cat">
+              <div class="ext-cat-row">
+                <div class="ext-cat-ic" style="background:rgba(191,90,242,0.15)">🧠</div>
+                <div class="ext-cat-info">
+                  <div class="ext-cat-name">Brainstorm</div>
+                  <div class="ext-cat-sess">3 sessions</div>
+                </div>
+                <div class="ext-cat-time" style="color:#BF5AF2">55m</div>
+              </div>
+              <div class="ext-bar"><div class="ext-bar-fill" style="width:52%;background:#BF5AF2"></div></div>
+            </div>
+
+            <div class="ext-cat">
+              <div class="ext-cat-row">
+                <div class="ext-cat-ic" style="background:rgba(255,59,48,0.15)">✏️</div>
+                <div class="ext-cat-info">
+                  <div class="ext-cat-name">Design</div>
+                  <div class="ext-cat-sess">2 sessions</div>
+                </div>
+                <div class="ext-cat-time" style="color:#FF375F">42m</div>
+              </div>
+              <div class="ext-bar"><div class="ext-bar-fill" style="width:40%;background:#FF375F"></div></div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="hero-note" style="margin-top:28px">Works on Chrome. No sign-up. No cloud. Everything stays on your machine.</p>
+
+  </div>
+</section>
+
+<!-- ── Story ────────────────────────────────────────────────────────────────── -->
+<section class="section" id="story">
+  <div class="container">
+    <div class="story-grid">
+      <div class="reveal">
+        <p class="story-label">The honest backstory</p>
+        <h2>Built for one person at their desk.</h2>
+        <div class="story-body">
+          <p>I have a job. A real one, with meetings and tickets and things that need to get done. But I also have goals — learning new tools, building skills, staying sharp on topics that actually matter to me long-term.</p>
+          <p>The problem: I had no idea how much time I was actually spending on learning versus just assuming I was. Half an hour on IBM SkillBuild feels like progress. But was it? Was it 20 minutes or 2 hours this week?</p>
+          <p>I needed a number. A real one. So I built this.</p>
+        </div>
+        <div class="story-callout">
+          "I didn't need a productivity app. I needed a mirror — something that quietly shows me what I'm actually doing with the hours between tasks."
+        </div>
+      </div>
+
+      <div class="reveal" style="transition-delay:0.15s">
+        <div style="display:flex;flex-direction:column;gap:12px">
+
+          <div style="background:var(--bg-card);border:0.5px solid var(--sep);border-radius:var(--r-lg);padding:22px">
+            <div style="font-size:32px;font-weight:700;letter-spacing:-1px;color:var(--blue);font-variant-numeric:tabular-nums;margin-bottom:4px">3h 22m</div>
+            <div style="font-size:13px;color:var(--txt-3)">Spent learning today — without trying to</div>
+          </div>
+
+          <div style="background:var(--bg-card);border:0.5px solid var(--sep);border-radius:var(--r-lg);padding:22px">
+            <div style="font-size:32px;font-weight:700;letter-spacing:-1px;color:var(--green);font-variant-numeric:tabular-nums;margin-bottom:4px">9</div>
+            <div style="font-size:13px;color:var(--txt-3)">Separate focus sessions across categories</div>
+          </div>
+
+          <div style="background:var(--bg-card);border:0.5px solid var(--sep);border-radius:var(--r-lg);padding:22px">
+            <div style="font-size:32px;font-weight:700;letter-spacing:-1px;color:var(--purple);font-variant-numeric:tabular-nums;margin-bottom:4px">0</div>
+            <div style="font-size:13px;color:var(--txt-3)">Manual timers started. It just runs.</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Privacy ──────────────────────────────────────────────────────────────── -->
+<section class="section">
+  <div class="container">
+    <div class="privacy-card reveal">
+      <div class="privacy-icon">🔒</div>
+      <div>
+        <div class="privacy-title">Everything stays on your computer. Always.</div>
+        <div class="privacy-body">
+          Focus Tracker uses Chrome's local storage — the same place your browser saves your settings. Your session data never leaves your machine. There's no server, no account, no sync, no telemetry. It's a file on your computer that only you can read.
+          <br/><br/>
+          This isn't a privacy promise from a startup. It's just how the extension is built. It <em>can't</em> send your data anywhere because it never tries to.
+        </div>
+        <div class="privacy-pills">
+          <span class="pill green">✓ No account</span>
+          <span class="pill green">✓ No server</span>
+          <span class="pill green">✓ No cloud sync</span>
+          <span class="pill green">✓ No telemetry</span>
+          <span class="pill blue">chrome.storage.local only</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Features ─────────────────────────────────────────────────────────────── -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="reveal">
+      <p class="story-label" style="text-align:center">What it does</p>
+      <h2 style="text-align:center">Built around how focus actually works.</h2>
+    </div>
+
+    <div class="feature-grid">
+
+      <div class="feat-card reveal">
+        <div class="feat-icon" style="background:rgba(10,132,255,0.12)">🤖</div>
+        <div class="feat-title">Fully automatic</div>
+        <div class="feat-body">Open a tracked website and it starts. Switch tabs and it pauses. No start/stop buttons. No timers to manage.</div>
+      </div>
+
+      <div class="feat-card reveal" style="transition-delay:0.05s">
+        <div class="feat-icon" style="background:rgba(48,209,88,0.12)">🧩</div>
+        <div class="feat-title">Smart session grouping</div>
+        <div class="feat-body">Leave a site and come back within 10 minutes? Same session. Gone longer? New one. It matches how real work actually flows.</div>
+      </div>
+
+      <div class="feat-card reveal" style="transition-delay:0.10s">
+        <div class="feat-icon" style="background:rgba(191,90,242,0.12)">🎛</div>
+        <div class="feat-title">Category manager</div>
+        <div class="feat-body">Add your own categories with custom emoji, colors, and domains — right inside the popup. No code changes needed ever again.</div>
+      </div>
+
+      <div class="feat-card reveal" style="transition-delay:0.15s">
+        <div class="feat-icon" style="background:rgba(255,159,10,0.12)">📅</div>
+        <div class="feat-title">Custom date range</div>
+        <div class="feat-body">View Today, Yesterday, Last 7 or 30 Days — or pick any date range you want. Good for weekly reviews or monthly retrospectives.</div>
+      </div>
+
+      <div class="feat-card reveal" style="transition-delay:0.20s">
+        <div class="feat-icon" style="background:rgba(255,55,95,0.12)">⏸</div>
+        <div class="feat-title">Idle-aware pausing</div>
+        <div class="feat-body">Step away from your desk? Tracker pauses automatically. Window loses focus? Paused. It only counts time when you're actually there.</div>
+      </div>
+
+      <div class="feat-card reveal" style="transition-delay:0.25s">
+        <div class="feat-icon" style="background:rgba(10,132,255,0.12)">🌗</div>
+        <div class="feat-title">Light & dark theme</div>
+        <div class="feat-body">Follows your preference or toggle manually. The interface is clean either way — designed to feel native to your OS.</div>
+      </div>
+
+    </div>
+
+    <!-- Categories built in -->
+    <div class="reveal" style="margin-top:48px">
+      <div style="background:var(--bg-card);border:0.5px solid var(--sep);border-radius:var(--r-xl);padding:32px 36px">
+        <p style="font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.07em;color:var(--txt-3);margin-bottom:18px">Comes pre-configured with</p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px">
+          <span class="pill" style="background:rgba(48,209,88,0.08);border-color:rgba(48,209,88,0.2);color:var(--green)">📚 Learning — IBM SkillBuild, Notion, Dicoding, IBM ALM</span>
+          <span class="pill" style="background:rgba(191,90,242,0.08);border-color:rgba(191,90,242,0.2);color:var(--purple)">🧠 Brainstorm — Claude, ChatGPT, Gemini</span>
+          <span class="pill" style="background:rgba(255,55,95,0.08);border-color:rgba(255,55,95,0.2);color:var(--red)">✏️ Design — Figma, Excalidraw</span>
+          <span class="pill" style="color:var(--txt-3)">+ Add anything you want →</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Install ──────────────────────────────────────────────────────────────── -->
+<section class="section" id="install">
+  <div class="container">
+    <div class="reveal">
+      <p class="story-label" style="text-align:center">Getting started</p>
+      <h2 style="text-align:center">Install in under 2 minutes.</h2>
+    </div>
+
+    <div class="steps">
+
+      <div class="step reveal">
+        <div class="step-num">1</div>
+        <div class="step-body">
+          <div class="step-title">Download the extension</div>
+          <div class="step-desc">
+            Click the button below to download <code>focus-tracker-v5.zip</code>. Save it anywhere on your computer, then unzip the folder.
+            <br/><br/>
+            <a href="focus-categories-tracker-v5.zip" class="btn-primary" style="display:inline-flex;margin-top:10px;font-size:14px;padding:10px 20px">
+              <svg width="14" height="14" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+              Download focus-tracker-v5.zip
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="step reveal">
+        <div class="step-num">2</div>
+        <div class="step-body">
+          <div class="step-title">Open Chrome extensions</div>
+          <div class="step-desc">
+            In Chrome, type <code>chrome://extensions</code> into the address bar and press Enter. You'll see a page listing all your installed extensions.
+          </div>
+        </div>
+      </div>
+
+      <div class="step reveal">
+        <div class="step-num">3</div>
+        <div class="step-body">
+          <div class="step-title">Enable Developer Mode</div>
+          <div class="step-desc">
+            In the top-right corner of the extensions page, toggle on <strong>Developer mode</strong>. This lets Chrome load extensions from local folders — it's safe and normal.
+          </div>
+        </div>
+      </div>
+
+      <div class="step reveal">
+        <div class="step-num">4</div>
+        <div class="step-body">
+          <div class="step-title">Load the extension</div>
+          <div class="step-desc">
+            Click <strong>Load unpacked</strong> (top-left button). Select the <code>focus-categories-tracker</code> folder you unzipped in step 1. The extension appears immediately in your list.
+          </div>
+        </div>
+      </div>
+
+      <div class="step reveal">
+        <div class="step-num">5</div>
+        <div class="step-body">
+          <div class="step-title">Pin it to your toolbar</div>
+          <div class="step-desc">
+            Click the puzzle piece icon (🧩) in Chrome's toolbar, find Focus Tracker, and click the pin icon. It'll sit in your toolbar, ready whenever you want to check your time.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── How to use ───────────────────────────────────────────────────────────── -->
+<section class="section" id="howto">
+  <div class="container">
+    <div class="reveal">
+      <p class="story-label" style="text-align:center">Using it</p>
+      <h2 style="text-align:center">Mostly, you don't have to do anything.</h2>
+    </div>
+
+    <div class="usage-grid">
+
+      <div class="usage-card reveal">
+        <div class="usage-em">🌐</div>
+        <div class="usage-title">Just browse normally</div>
+        <div class="usage-desc">Open any tracked site — IBM SkillBuild, Figma, Claude — and Focus Tracker starts recording immediately. No button to press.</div>
+      </div>
+
+      <div class="usage-card reveal" style="transition-delay:0.07s">
+        <div class="usage-em">📊</div>
+        <div class="usage-title">Check the popup anytime</div>
+        <div class="usage-desc">Click the ⏱ icon in your toolbar to see today's breakdown, total focus time, and individual session timestamps.</div>
+      </div>
+
+      <div class="usage-card reveal" style="transition-delay:0.14s">
+        <div class="usage-em">⚙️</div>
+        <div class="usage-title">Add sites from inside the popup</div>
+        <div class="usage-desc">Click the settings icon, tap a category to edit it, type a new domain and press Enter. It saves instantly and starts tracking.</div>
+      </div>
+
+      <div class="usage-card reveal" style="transition-delay:0.21s">
+        <div class="usage-em">📅</div>
+        <div class="usage-title">Review your week or month</div>
+        <div class="usage-desc">Switch between Today, Yesterday, 7 Days, 30 Days, or pick a custom date range to see exactly how you spent your time.</div>
+      </div>
+
+      <div class="usage-card reveal" style="transition-delay:0.28s">
+        <div class="usage-em">🌗</div>
+        <div class="usage-title">Switch themes</div>
+        <div class="usage-desc">Tap the sun/moon icon in the popup header to toggle between dark and light mode. Preference is remembered between sessions.</div>
+      </div>
+
+      <div class="usage-card reveal" style="transition-delay:0.35s">
+        <div class="usage-em">🗑</div>
+        <div class="usage-title">Clear your history</div>
+        <div class="usage-desc">Tap the trash icon and confirm to wipe all session data. Your categories and settings are kept. A clean slate whenever you need one.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Final CTA ────────────────────────────────────────────────────────────── -->
+<section class="cta-section">
+  <div class="container">
+    <div class="reveal">
+      <div style="font-size:48px;margin-bottom:20px">⏱</div>
+      <h2>Start knowing where your hours go.</h2>
+      <p class="cta-sub">Free, private, and already running in the background. You won't think about it until you open it — and then you'll actually know.</p>
+      <a href="#install" class="btn-primary" style="display:inline-flex;font-size:17px;padding:16px 36px">
+        Download Focus Tracker — Free
+      </a>
+      <p style="margin-top:16px;font-size:13px;color:var(--txt-3)">Chrome only · macOS, Windows, Linux · No account · Works offline</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ───────────────────────────────────────────────────────────────── -->
+<footer>
+  <p>Focus Tracker — a personal project. Built for the space between tasks.</p>
+  <p style="margin-top:6px">Data stored with <code style="font-family:SF Mono,Fira Code,monospace;font-size:11px;background:var(--bg-raised);padding:2px 6px;border-radius:4px">chrome.storage.local</code> · Never leaves your machine</p>
+</footer>
+
+<script src="script.js">
+</script>
+
+</body>
+</html>
